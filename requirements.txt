@@ -1,0 +1,20 @@
+# Core API Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.0.0
+
+# OpenAI for incident analysis
+openai>=0.28.0
+
+# HTTP Client
+httpx>=0.25.0
+requests>=2.31.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Optional: Gradio for Web Interface (if using chatbot)
+# gradio>=4.0.0
+
+# Note: Removed problematic 'agents' library that was causing TensorFlow conflicts
+# Now using OpenAI API directly for incident analysis
